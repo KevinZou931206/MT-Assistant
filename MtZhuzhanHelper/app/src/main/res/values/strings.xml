@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_label">MT助手·开源版</string>
+    <string name="app_name">MT助手</string>
+    <string name="selected_slots">已选 %1$d / %2$d 个槽位</string>
+    <string name="selected_tasks">已选 %1$d / %2$d 项</string>
+    <string name="checked_slot">✓ %1$s</string>
+    <string name="overlay_slots">已选 %1$d / %2$d</string>
+    <string name="overlay_logs">最近 %1$d 条</string>
+    <string name="accessibility_service_desc">仅在豆豆 MT 前台执行已选的助战、日常、工会能量或宠物操作。用于检查游戏窗口、模拟手势和填写宠物名。</string>
+</resources>

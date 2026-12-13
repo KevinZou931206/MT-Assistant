@@ -1,0 +1,77 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.mt.zhuzhanhelper'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.mt.zhuzhanhelper.oss"
+        minSdk 24
+        targetSdk 34
+        versionCode 57
+        versionName "1.8.9"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+            if (project.hasProperty('isolatedReplay')) applicationIdSuffix '.replay'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets.main.assets.srcDir(layout.buildDirectory.dir("distributionNotices"))
+    sourceSets.androidTest.assets.srcDir(layout.buildDirectory.dir("replayAssets"))
+}
+
+// 仅供仪器测试使用，绝不把账号截图打入助手 APK。
+def replayAssets = tasks.register('prepareReplayAssets', Sync) {
+    from('../../.local') {
+        include 'replay-expected.properties'
+        include 'qa5-rh009.png', 'qa5-rh010.png', 'qa5-rh011.png', 'qa5-rhresult.png', 'qa5-rhfinish.png'
+        include 'qa5-energyReopen.png', 'qa5-tf034.png', 'qa5-tf026.png', 'qa5-energyDone187.png'
+        include 'qa5-e3270.png', 'qa5-ek000.png', 'qa5-ek013.png', 'qa5-en011.png'
+        include 'qa5-gameBlock.png', 'qa5-ehnow.png', 'qa5-eh011.png'
+        include 'qa5-ef006.png', 'qa5-ef013.png', 'qa5-ef014.png', 'qa5-ef016.png', 'qa5-efcurrent.png'
+        include 'qa5-pfb001.png', 'qa5-pflook.png', 'qa5-pfexpanded.png', 'qa5-pfbresult.png', 'qa5-pfbsettled.png', 'qa5-pfbafter.png'
+        include 'qa5-u109.png', 'qa5-u094.png', 'qa5-hei1.png', 'qa5-hei2.png'
+        include 'qa5-n131.png', 'qa5-n133.png', 'qa5-n135.png', 'qa5-n137.png'
+        include 'qa5-u000.png', 'qa5-n035.png', 'qa5-n084.png', 'qa5-n107.png', 'qa5-n115.png'
+        include 'qa5-k004.png', 'qa5-j028.png', 'qa5-j026.png', 'qa5-j018.png', 'qa5-j006.png'
+        include 'qa5-j004.png', 'qa5-portal4.png', 'qa5-firstPig.png', 'qa5-m005.png', 'qa5-m007.png'
+        include 'qa5-realmRun.png', 'qa5-realmRule.png', 'qa5-p005.png', 'qa5-p006.png', 'qa5-petErr.png'
+        include 'qa5-r004.png', 'qa5-r006.png', 'qa5-r008.png', 'qa5-r010.png', 'qa5-d000.png'
+        include 'qa5-g004.png', 'qa5-g005.png', 'qa5-g012.png', 'qa5-g013.png', 'live181-tyrande.png'
+        include 'end2.png', 'materials1.png', 'hallb1.png', 'materials3.png', 'events.png'
+        include 'normal.png', 'elite.png', 'eliteauto.png', 'petbag.png', 'petdetail.png'
+        include 'petsell.png', 'realm.png', 'petwild.png', 'petentry.png', 'petsplit.png'
+    }
+    from('../../截图/助战') { include '助战页-?.png', '重置激活.png', '继续重置.png' }
+    into layout.buildDirectory.dir("replayAssets")
+}
+def releaseNotices = tasks.register('prepareNotices', Sync) {
+    from('../..') { include 'LICENSE', 'THIRD_PARTY.md' }
+    into layout.buildDirectory.dir("distributionNotices")
+}
+tasks.configureEach {
+    if (name == 'preBuild') dependsOn(replayAssets, releaseNotices)
+}
+
+dependencies {
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.mlkit:text-recognition-chinese:16.0.0'
+}

@@ -1,0 +1,6 @@
+{
+  "ai": "codex",
+  "script": "ps",
+  "skills": true,
+  "feature_numbering": "sequential"
+}

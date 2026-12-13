@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#35180e">
+  <meta name="description" content="MT助手是面向《我叫MT》玩家的非官方开源 Android 工具，支持场外助战、每日日常、工会能量和秘境宠物。查看安装指南、下载 APK 或获取源代码。">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; connect-src 'none'; form-action 'none'">
+  <title>MT助手 · 我叫MT 玩家开源工具</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mt.svg">
+  <link rel="preload" href="assets/hero.webp" as="image">
+  <link rel="preload" href="assets/title.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.59.1.8-.25.8-.56l-.02-2.2c-3.27.71-3.96-1.38-3.96-1.38-.54-1.35-1.31-1.71-1.31-1.71-1.07-.73.08-.72.08-.72 1.18.08 1.8 1.21 1.8 1.21 1.05 1.8 2.75 1.28 3.42.98.11-.76.41-1.28.75-1.58-2.6-.3-5.34-1.3-5.34-5.8 0-1.28.45-2.33 1.21-3.15-.12-.3-.52-1.5.12-3.11 0 0 .99-.32 3.23 1.2a11.1 11.1 0 0 1 5.88 0c2.24-1.52 3.23-1.2 3.23-1.2.64 1.61.24 2.81.12 3.11a4.55 4.55 0 0 1 1.21 3.15c0 4.52-2.75 5.5-5.37 5.79.42.36.8 1.08.8 2.18l-.01 3.23c0 .32.21.67.81.56A11.7 11.7 0 0 0 12 .6Z"/></symbol>
+ <symbol id="android" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M1 18a11 11 0 0 1 5.6-9.55L4.4 4.6a.75.75 0 0 1 1.3-.75l2.3 4A11 11 0 0 1 16 7.85l2.3-4a.75.75 0 0 1 1.3.75l-2.2 3.85A11 11 0 0 1 23 18ZM7.3 14.6a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2Zm9.4 0a1.1 1.1 0 1 0 0-2.2 1.1 1.1 0 0 0 0 2.2Z"/></symbol>
+ <symbol id="qr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" d="M2 2h7v7H2zM15 2h7v7h-7zM2 15h7v7H2zM14 13v4h4v5m4-9v4m-9 5v-2m9 2v-2M5 5.5h1m12 0h1M5 18.5h1"/></symbol>
+</svg>
+<header>
+ <div class="wrap bar">
+  <a href="#top" class="brand"><img src="assets/mt.svg" width="44" height="44" alt="">MT助手</a>
+  <nav id="navigation" aria-label="主导航"><a href="#top" aria-current="location">首页</a><a href="#modes">功能介绍</a><a href="#guide">使用指南</a><a href="#faq">常见问题</a></nav>
+  <a class="github" href="https://github.com/KevinZou931206/MT-Assistant"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+  <button id="menu" aria-label="菜单" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+ </div>
+</header>
+<main>
+ <section class="hero" aria-label="MT助手下载">
+  <div class="wrap intro">
+   <div class="eyebrow"><span></span>《我叫MT》非官方开源工具<span></span></div>
+   <h1 aria-label="MT助手"><span>MT</span><b>助手</b></h1>
+   <p class="tag">把日常交给助手，留时间去冒险。</p>
+   <div class="actions">
+    <a class="primary" href="https://github.com/KevinZou931206/MT-Assistant/releases/download/v1.8.9/MT-Assistant-1.8.9.apk"><svg aria-hidden="true"><use href="#android"/></svg>下载安卓版</a>
+    <a class="secondary" href="assets/download.png" id="scan"><svg aria-hidden="true"><use href="#qr"/></svg>扫码下载</a>
+   </div>
+   <p class="meta"><a href="https://github.com/KevinZou931206/MT-Assistant/releases/tag/v1.8.9">v1.8.9</a><i></i>Android 7.0 及以上<i></i>APK · <span data-size>42.4 MiB</span></p>
+  </div>
+  <div class="trim" aria-hidden="true"><b></b></div>
+ </section>
+ <section id="modes" class="wrap part">
+  <h2>四大功能</h2>
+  <div class="cards">
+   <article><div class="emblem"></div><h3>场外助战</h3><p>按槽位设置英雄和目标属性，达到条件后再保存。</p><details><summary>使用提示</summary>可先用「查当前属性」核对。自动重置会消耗勋章，请设置保留量。</details></article>
+   <article><div class="emblem"></div><h3>每日日常</h3><p>勾选要做的副本和活动，跳过当天已完成的任务。</p><details><summary>使用提示</summary>先检查活动时段和难度。日常与工会共用购买体力开关。</details></article>
+   <article><div class="emblem"></div><h3>工会能量</h3><p>自动扫荡普通 33-4，按游戏显示的剩余次数核算。</p><details><summary>使用提示</summary>余次不足 100 时停止。仅在启用补给并确认 0 符石补 900 体力时自动补充。</details></article>
+   <article><div class="emblem"></div><h3>秘境宠物</h3><p>探索秘境、识别宠物属性，按规则改名和保护。</p><details><summary>使用提示</summary>探索可能消耗召唤券。只想查看属性时，请先关掉改名、保护和出售，并核对循环次数。</details></article>
+  </div>
+ </section>
+ <section id="guide" class="wrap part">
+  <h2>使用指南</h2>
+  <ol>
+   <li><h3>安装开源版</h3><p><a href="https://github.com/KevinZou931206/MT-Assistant/releases/download/v1.8.9/MT-Assistant-1.8.9.apk">下载签名 APK</a>，在安卓手机上按系统提示安装。它与早期调试版独立，设置不互通。</p></li>
+   <li><h3>按需开启权限</h3><p>打开右上角「权限」，给「MT助手·开源版」开启悬浮窗和无障碍。免 ROOT 模式下，按提示授权本次屏幕采集。</p></li>
+   <li><h3>选择任务并开始</h3><p>核对任务和消耗上限，点「开启悬浮窗并进游戏」。进入游戏主页后点「开始」。随时可停止，点 × 关闭悬浮窗并结束录屏。</p></li>
+  </ol>
+  <aside>自动操作可能消耗游戏资源。首次使用请在场观察，遇到异常先核对游戏结果，避免重复扣费。</aside>
+ </section>
+ <section id="faq" class="wrap part">
+  <h2>常见问题</h2>
+  <details><summary>支持哪些设备和游戏版本？</summary><p>支持 Android 7.0 及以上，按豆豆 MT 客户端的竖屏界面设计。没有 iOS 版。其他渠道或游戏更新后，界面识别可能不同。请遵守游戏规则，自行评估使用风险。</p></details>
+  <details><summary>为什么需要无障碍和录屏？会保存哪些信息？</summary><p>免 ROOT 模式用无障碍检查游戏窗口、执行手势和填写宠物名，改名可能替换剪贴板。屏幕采集用于本机识别，请避免展示私人消息。运行日志和部分助战截图会留在设备上，分享前请脱敏。详见<a href="https://github.com/KevinZou931206/MT-Assistant/blob/v1.8.9/PRIVACY.md">隐私说明</a>。</p></details>
+  <details><summary>能和原来的 MT助手 一起使用吗？</summary><p>开源版可以和原调试版同时安装。只给正在用的版本授权，请勿同时运行两个版本。安装包名称为「MT助手·开源版」。</p></details>
+  <details id="check"><summary>如何校验安装包和获取源码？</summary><p>核对 v1.8.9 安装包的 SHA-256，或查看 <a href="https://github.com/KevinZou931206/MT-Assistant/releases/tag/v1.8.9">版本记录与校验文件</a>。与此版本对应的 <a href="https://github.com/KevinZou931206/MT-Assistant/tree/v1.8.9">GPL-3.0 源码</a> 可直接浏览。</p><div class="hash"><code id="checksum">68b9a5e4e0cd700c05d17d29275ecaceaa1a1400e4cadf723a125775ea4b970e</code><button id="copy" hidden>复制</button></div></details>
+ </section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img width="34" height="34" src="assets/mt.svg" alt="">MT助手</a><small>玩家独立开发，与游戏官方无关</small><a href="https://github.com/KevinZou931206/MT-Assistant/blob/v1.8.9/PRIVACY.md">隐私说明</a><a href="https://github.com/KevinZou931206/MT-Assistant/blob/v1.8.9/LICENSE">GPL-3.0</a><a href="https://github.com/KevinZou931206/MT-Assistant">源代码 ↗</a></div></footer>
+<dialog id="scanner" aria-labelledby="qrTitle">
+ <form method="dialog"><button aria-label="关闭二维码">×</button></form>
+ <h3 id="qrTitle">扫码下载安卓版</h3><p>使用手机相机或浏览器扫码</p>
+ <img src="assets/download.png" alt="MT助手 v1.8.9 安卓安装包二维码" width="224" height="224">
+ <p><a href="https://github.com/KevinZou931206/MT-Assistant/releases/download/v1.8.9/MT-Assistant-1.8.9.apk">直接下载 APK · 42.4 MiB</a></p>
+</dialog>
+</body>
+</html>

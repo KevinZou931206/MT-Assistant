@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#AE321B</item>
+        <item name="colorPrimaryDark">#633721</item>
+        <item name="colorAccent">#AE321B</item>
+        <item name="android:colorAccent">#AE321B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#351D16</item>
+        <item name="android:windowBackground">#38231D</item>
+        <item name="android:textColorPrimary">#3D2216</item>
+        <item name="alertDialogTheme">@style/MtDialog</item>
+    </style>
+    <style name="MtDialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:colorBackground">#FFF8E8</item>
+        <item name="android:textColorPrimary">#3D2216</item>
+        <item name="colorAccent">#A53114</item>
+        <item name="colorPrimary">#A53114</item>
+    </style>
+</resources>

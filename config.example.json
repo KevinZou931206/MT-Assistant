@@ -1,0 +1,92 @@
+{
+  "adb_path": "",
+  "device": "",
+  "package_name": "com.locojoy.immt_a_chs.doudouwan",
+  "activity_name": "com.locojoy.IamMT",
+  "min_medals": 50,
+  "poll_interval_ms": 100,
+  "post_roll_settle_ms": 150,
+  "roll_timeout_ms": 5000,
+  "max_rolls_per_slot": 1,
+  "save_debug_on_hit": false,
+  "save_debug_on_suspect": false,
+  "beep_on_hit": true,
+  "targets": [
+    {
+      "slot": 1,
+      "hero": "泰兰妲",
+      "aliases": [
+        "泰兰妲",
+        "泰兰德",
+        "泰兰姐",
+        "泰兰坦",
+        "泰兰"
+      ],
+      "attr": "生命",
+      "min_value": 9900,
+      "enabled": false
+    },
+    {
+      "slot": 2,
+      "hero": "阿莱克斯",
+      "aliases": [
+        "阿莱克斯",
+        "阿菜克斯",
+        "阿莱克"
+      ],
+      "attr": "生命",
+      "min_value": 9900,
+      "enabled": false
+    },
+    {
+      "slot": 3,
+      "hero": "乌瑟尔",
+      "aliases": [
+        "乌瑟尔",
+        "鸟瑟尔",
+        "马瑟尔",
+        "瑟尔"
+      ],
+      "attr": "生命",
+      "min_value": 9900,
+      "enabled": false
+    },
+    {
+      "slot": 4,
+      "hero": "深渊怒吼",
+      "aliases": [
+        "深渊怒吼",
+        "深洲怒吼",
+        "深渊怒"
+      ],
+      "attr": "物理穿透",
+      "min_value": 4900,
+      "enabled": false
+    },
+    {
+      "slot": 5,
+      "hero": "铜须",
+      "aliases": [
+        "铜须",
+        "钢须",
+        "铜顺",
+        "铜颁"
+      ],
+      "attr": "暴击",
+      "min_value": 1900,
+      "enabled": false
+    },
+    {
+      "slot": 6,
+      "hero": "死亡之翼",
+      "aliases": [
+        "死亡之翼",
+        "死亡之",
+        "亡之翼"
+      ],
+      "attr": "物理穿透",
+      "min_value": 4900,
+      "enabled": false
+    }
+  ]
+}
